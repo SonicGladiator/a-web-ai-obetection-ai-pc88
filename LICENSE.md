@@ -1,4 +1,4 @@
-# 
+# 自动 A web AI object detection 模板。集成 计算机视觉 和 AI安全，性能最大化。
 
 
 
